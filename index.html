@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Guía del Delantero</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+/* CONTENEDOR */
+.book {
+  width: 90%;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+/* PORTADA */
+.cover {
+  display: block;
+}
+
+.cover img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #00c3ff;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+/* PÁGINAS */
+.page {
+  display: none;
+  text-align: left;
+  background: #222;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.active {
+  display: block;
+}
+
+h1 {
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="book">
+
+  <!-- PORTADA -->
+  <div class="cover active" id="cover">
+    <img src="TU_IMAGEN_BENZEMA_AQUI.jpg">
+    <button onclick="openPage(1)">Abrir libro 📖</button>
+  </div>
+
+  <!-- PÁGINA 1 -->
+  <div class="page" id="page1">
+    <h1>⚡ RAPIDEZ DEL DELANTERO</h1>
+
+    <p>
+    La rapidez es una de las habilidades más importantes para un delantero. No se trata solo de correr rápido, sino de reaccionar antes que los demás, anticipar jugadas y moverte con inteligencia dentro del campo.
+
+    Un delantero rápido siempre tiene ventaja sobre los defensas. Para lograrlo, debes entrenar tanto tu velocidad física como tu velocidad mental. La rapidez comienza desde la mente: anticipar, leer el juego y reaccionar en milisegundos.
+
+    🔥 TIP CLAVE:
+    Siempre mantente en movimiento. Un delantero estático es fácil de marcar. Realiza desmarques constantes, cambia de dirección y sorprende al defensor.
+
+    ⚡ EJERCICIO 1:
+    Sprint corto: corre 10-20 metros al máximo durante 10 repeticiones. Descansa 30 segundos entre cada sprint.
+
+    ⚡ EJERCICIO 2:
+    Zig-zag con conos: mejora tu cambio de dirección. Hazlo lo más rápido posible sin perder el control.
+
+    ⚡ EJERCICIO 3:
+    Reacción: pídele a alguien que te dé señales (izquierda/derecha) y reacciona lo más rápido posible.
+
+    💪 ENTRENAMIENTO:
+    Entrena velocidad 3 veces por semana. Combina sprints, cambios de ritmo y ejercicios de reacción.
+
+    ⚠️ CONSEJO PRO:
+    No solo corras rápido… aprende CUÁNDO correr. El timing es lo que diferencia a un jugador promedio de uno profesional.
+    </p>
+
+    <div class="nav">
+      <button onclick="backCover()">⬅️ Portada</button>
+      <button onclick="openPage(2)">Siguiente ➡️</button>
+    </div>
+  </div>
+
+  <!-- PÁGINA 2 -->
+  <div class="page" id="page2">
+    <h1>🎯 DISPARO Y DEFINICIÓN</h1>
+
+    <p>
+    El disparo es el arma principal de un delantero. No basta con patear fuerte, debes saber cómo, cuándo y dónde tirar.
+
+    🔥 POSICIONAMIENTO:
+    Antes de disparar, observa tu entorno. ¿Dónde está el portero? ¿Dónde están los defensas? Coloca tu cuerpo correctamente.
+
+    ⚽ TIP CLAVE:
+    Inclina tu cuerpo ligeramente hacia adelante para tiros bajos y hacia atrás para elevar el balón.
+
+    ⚡ FUERZA:
+    Usa el empeine para tiros potentes. Asegúrate de golpear el balón con firmeza y seguir el movimiento.
+
+    🎯 COLOCACIÓN:
+    No siempre dispares fuerte. Muchas veces lo mejor es colocar el balón lejos del portero.
+
+    ⚡ EJERCICIO 1:
+    Tiros al arco desde diferentes ángulos. Practica 30 disparos diarios.
+
+    ⚡ EJERCICIO 2:
+    Disparo rápido: recibe balón y dispara en menos de 2 segundos.
+
+    ⚡ EJERCICIO 3:
+    Tiros con ambas piernas. Esto te hará más impredecible.
+
+    💪 ENTRENAMIENTO:
+    Practica disparos después de correr. Así simulas situaciones reales de partido.
+
+    ⚠️ CONSEJO PRO:
+    La calma es clave. Los grandes delanteros mantienen la tranquilidad frente al arco.
+    </p>
+
+    <div class="nav">
+      <button onclick="openPage(1)">⬅️ Anterior</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function openPage(num) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('cover').classList.remove('active');
+  document.getElementById('page' + num).classList.add('active');
+}
+
+function backCover() {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('cover').classList.add('active');
+}
+</script>
+
+</body>
+  </html>
